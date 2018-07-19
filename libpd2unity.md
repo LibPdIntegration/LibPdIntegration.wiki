@@ -107,27 +107,27 @@ MIDI object Events:
 ***
 
 ### **`static event LibPdInstance.Bang`**
-Event for listening to Pure Data bang signals. See the [LibPdBang](#void-libpdbangstring-receiver) delegate.
+Event for listening to Pure Data bang signals from **`send`** objects. See the [LibPdBang](#void-libpdbangstring-receiver) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Float`**
-Event for listening to Pure Data float signals. See the [LibPdFloat](#void-libpdfloatstring-receiver-float-value) delegate.
+Event for listening to Pure Data float signals **`send`** objects. See the [LibPdFloat](#void-libpdfloatstring-receiver-float-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Symbol`**
-Event for listening to Pure Data symbol (string) signals. See the [LibPdSymbol](#void-libpdsymbolstring-receiver-string-value) delegate.
+Event for listening to Pure Data symbol (string) signals **`send`** objects. See the [LibPdSymbol](#void-libpdsymbolstring-receiver-string-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.List`**
-Event for listening to Pure Data list signals. See the [LibPdList](#void-libpdliststring-receiver-object-args) delegate.
+Event for listening to Pure Data list signals **`send`** objects. See the [LibPdList](#void-libpdliststring-receiver-object-args) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Message`**
-Event for listening to Pure Data messages. See the [LibPdMessage](#void-libpdmessagestring-receiver-string-symbol-object-args) delegate.
+Event for listening to Pure Data messages **`send`** objects. See the [LibPdMessage](#void-libpdmessagestring-receiver-string-symbol-object-args) delegate.
 
 ***
 ***
