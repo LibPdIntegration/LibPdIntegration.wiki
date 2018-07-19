@@ -163,7 +163,9 @@ Event for listening to polyphonic Pure Data MIDI Aftertouch signals. Listens to 
 ***
 
 ### **`static event LibPdInstance.MidiByte`**
-Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pure Data's **`midiout`** object. See the [LibPdMidiByte](#delegate-void-libpdmidibyteint-channel-int-value) delegate.
+Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pure Data's **`midiout`** object. See the [LibPdMidiByte](#delegate-void-libpdmidibyteint-port-int-value) delegate.
+
+***
 
 ## Delegates
 
@@ -173,6 +175,15 @@ Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pur
 - **`delegate void `[`LibPdSymbol`](#delegate-void-libpdsymbolstring-sender-string-value)`(string sender, string value)`**
 - **`delegate void `[`LibPdList`](#delegate-void-libpdliststring-sender-object-args)`(string sender, object[] args)`**
 - **`delegate void `[`LibPdMessage`](#delegate-void-libpdmessagestring-sender-string-symbol-object-args)`(string sender, string symbol, object[] args)`**
+
+MIDI object Delegates:
+- **`delegate void `[`LibPdMidiNoteOn`](#delegate-void-libpdmidinoteonint-channel-int-pitch-int-velocity)`(int channel, int pitch, int velocity)`**
+- **`delegate void `[`LibPdMidiControlChange`](#delegate-void-libpdmidicontrolchangeint-channel-int-controller-int-value)`(int channel, int controller, int value)`**
+- **`delegate void `[`LibPdMidiProgramChange`](#delegate-void-libpdmidiprogramchangeint-channel-int-program)`(int channel, int program)`**
+- **`delegate void `[`LibPdMidiPitchBend`](#delegate-void-libpdmidipitchbendint-channel-int-value)`(int channel, int value)`**
+- **`delegate void `[`LibPdMidiAftertouch`](#delegate-void-libpdmidiaftertouchint-channel-int-value)`(int channel, int value)`**
+- **`delegate void `[`LibPdMidiPolyAftertouch`](#delegate-void-libpdmidipolyaftertouchint-channel-int-pitch-int-value)`(int channel, int pitch, int value)`**
+- **`delegate void `[`LibPdMidiByte`](#delegate-void-libpdmidibyteint-port-int-value)`(int port, int value)`**
 
 ***
 
@@ -223,3 +234,77 @@ Delegate function signature for functions that listen to Pure Data list signals 
 |args            |**`object[]`**  |Array of values sent from the aforementioned **`send`** object. May be any combination of floats and strings.|
 
 Delegate function signature for functions that listen to Pure Data message signals sent from **`send`** objects. See the [Message](#static-event-libpdinstancemessage) Event.
+
+***
+***
+
+### **`delegate void LibPdMidiNoteOn(int channel, int pitch, int velocity)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|pitch           |**`int`**       |MIDI note number (0 - 127).                                                     |
+|velocity        |**`int`**       |Velocity of the note (0 - 127). Any Note Offs will appear as Note Ons with a velocity of 0.|
+
+Delegate function signature for functions that listen to Pure Data MIDI Note On messages. See the [MidiNoteOn](#static-event-libpdinstancemidinoteon) Event.
+
+***
+
+### **`delegate void LibPdMidiControlChange(int channel, int controller, int value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|controller      |**`int`**       |MIDI controller number (0 - 127).                                               |
+|value           |**`int`**       |MIDI controller value (0 - 127).                                                |
+
+Delegate function signature for functions that listen to Pure Data MIDI CC messages. See the [MidiControlChange](#static-event-libpdinstancemidicontrolchange) Event.
+
+***
+
+### **`delegate void LibPdMidiProgramChange(int channel, int program)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|program         |**`int`**       |The MIDI program to change to (0 - 127).                                        |
+
+Delegate function signature for functions that listen to Pure Data MIDI Program Change messages. See the [MidiProgramChange](#static-event-libpdinstancemidiprogramchange) Event.
+
+***
+
+### **`delegate void LibPdMidiPitchBend(int channel, int value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|value           |**`int`**       |MIDI pitch bend value (-8196 - +8196).                                          |
+
+Delegate function signature for functions that listen to Pure Data MIDI Pitch Bend messages. See the [MidiPitchBend](#static-event-libpdinstancemidipitchbend) Event.
+
+***
+
+### **`delegate void LibPdMidiAftertouch(int channel, int value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|value           |**`int`**       |MIDI aftertouch value (0 - 127).                                                |
+
+Delegate function signature for functions that listen to Pure Data MIDI Aftertouch messages. See the [MidiAftertouch](#static-event-libpdinstancemidiaftertouch) Event.
+
+***
+
+### **`delegate void LibPdMidiPolyAftertouch(int channel, int pitch int value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|channel         |**`int`**       |Channel of the MIDI message (0 - 15).                                           |
+|pitch           |**`int`**       |MIDI note to apply aftertouch to (0 - 127).                                     |
+|value           |**`int`**       |MIDI aftertouch value (0 - 127).                                                |
+
+Delegate function signature for functions that listen to polyphonic Pure Data MIDI Aftertouch messages. See the [MidiPolyAftertouch](#static-event-libpdinstancemidipolyaftertouch) Event.
+
+***
+
+### **`delegate void LibPdMidiByte(int port, int value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|port            |**`int`**       |Pure Data MIDI port.                                                            |
+|value           |**`int`**       |A single MIDI byte.                                                             |
+
+Delegate function signature for functions that listen to Pure Data MIDI Byte messages. See the [MidiByte](#static-event-libpdinstancemidibyte) Event.
