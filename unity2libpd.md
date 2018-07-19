@@ -8,7 +8,7 @@ In most cases, **`receive`** objects provide more flexibility, but MIDI may prov
 
 Communicating with Receive Objects:
 - **`void `[`SendBang`](#void-sendbangstring-receiver)`(string receiver)`**
-- **`void `[`SendFloat`](#void-sendfloatstring-receiver-float-val)`(string receiver, float value)`**
+- **`void `[`SendFloat`](#void-sendfloatstring-receiver-float-value)`(string receiver, float value)`**
 - **`void `[`SendSymbol`](#void-sendsymbolstring-receiver-string-symbol)`(string receiver, string symbol)`**
 - **`void `[`SendList`](#void-sendliststring-receiver-params-object-args)`(string receiver, params object[] args)`**
 - **`void `[`SendMessage`](#void-sendmessagestring-receiver-string-symbol-params-object-args)`(string receiver, string symbol, params object[] args)`**
