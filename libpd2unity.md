@@ -56,5 +56,5 @@ class LibPd2UnityExample : public MonoBehaviour {
         //which object sent this bang.
         Debug.Log("Received a bang from: " + name);
     }
-};
+}
 ```
