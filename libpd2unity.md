@@ -17,7 +17,7 @@ As with communication in the opposite direction, you can either receive signals 
 1. Detach the previous function from its associated C# Event.
 2. UnBind from the named **`send`** object in the patch (not necessary if you're only interested in MIDI).
 
-Bind()****LINK!!!!**** and UnBind()****LINK!!!!**** are libpd functions, and are required if you're using Pure Data **`send`** objects for communication. If we do not bind to a named **`send`** object, libpd will never make that data available outside of the patch itself.
+Bind()****LINK!!!!**** and UnBind()****LINK!!!!**** are libpd functions, and are required if you're using Pure Data **`send`** objects for communication. If you do not bind to a named **`send`** object, libpd will never make that data available outside of the patch itself.
 
 LibPdIntegration implements C# [Events](#events) for every signal that libpd may send from a patch. In order to listen to those signals, LibPdIntegration provides a set of [Delegates](#delegates). After implementing a function based on the signature of one of these delegates, you can then attach it to its associated Event to be informed whenever libpd sends that particular signal.
 
