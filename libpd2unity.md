@@ -48,7 +48,8 @@ class LibPd2UnityExample : public MonoBehaviour {
     }
 
     //Our receive function. Will be called whenever we receive a bang from the
-    //"BangTest" send object in the PD patch.
+    //"BangTest" send object in the PD patch. Note that this function matches
+    //the LibPdBang delegate function signature.
     void BangReceive(string name) {
         //Note that BangReceive will actually get called for every send object
         //that we have Bind()-ed to which sends a bang. With more complicated
