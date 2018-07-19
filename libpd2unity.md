@@ -6,7 +6,7 @@
 - [Delegates](#delegates)
 
 ## Summary
-As with communication in the other direction, you can either receive signals from Pure Data via named **`send`** objects, or MIDI objects. Communicating from a Pure Data patch to Unity is however a little more involved than communication in the opposite direction. It requires the following steps:
+As with communication in the opposite direction, you can either receive signals from Pure Data via named **`send`** objects, or MIDI objects. Communicating from a Pure Data patch to Unity is however a little more involved than communication in the other direction. It requires the following steps:
 
 **Initialisation:**
 1. Bind to the named **`send`** object in the patch (not necessary if you're only interested in MIDI).
