@@ -1,4 +1,4 @@
-[Home](Home)
+## [Home](Home)
 
 ## API Reference
 - [Communicating from Unity to libpd](unity2libpd)
