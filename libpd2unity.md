@@ -83,3 +83,84 @@ Bind to the named **`send`** object in a Pure Data patch (necessary in order to 
 |symbol          |**`string`**    |Name of the **`send`** object to stop listening to.                             |
 
 Un-bind from a previously bound named **`send`** object.
+
+***
+
+## Events
+
+**`send`** object Events:
+- [**`static event LibPdInstance.Bang`**](#static-event-libpdinstancebang)
+- [**`static event LibPdInstance.Float`**](#static-event-libpdinstancefloat)
+- [**`static event LibPdInstance.Symbol`**](#static-event-libpdinstancesymbol)
+- [**`static event LibPdInstance.List`**](#static-event-libpdinstancelist)
+- [**`static event LibPdInstance.Message`**](#static-event-libpdinstancemessage)
+
+MIDI object Events:
+- [**`static event LibPdInstance.MidiNoteOn`**](#static-event-libpdinstancemidinoteon)
+- [**`static event LibPdInstance.MidiControlChange`**](#static-event-libpdinstancemidicontrolchange)
+- [**`static event LibPdInstance.MidiProgramChange`**](#static-event-libpdinstancemidiprogramchange)
+- [**`static event LibPdInstance.MidiPitchBend`**](#static-event-libpdinstancemidipitchbend)
+- [**`static event LibPdInstance.MidiAftertouch`**](#static-event-libpdinstancemidiaftertouch)
+- [**`static event LibPdInstance.MidiPolyAftertouch`**](#static-event-libpdinstancemidipolyaftertouch)
+- [**`static event LibPdInstance.MidiByte`**](#static-event-libpdinstancemidibyte)
+
+***
+
+### **`static event LibPdInstance.Bang`**
+Event for listening to Pure Data bang signals. See the [LibPdBang](#void-libpdbangstring-receiver) delegate.
+
+***
+
+### **`static event LibPdInstance.Float`**
+Event for listening to Pure Data float signals. See the [LibPdFloat](#void-libpdfloatstring-receiver-float-value) delegate.
+
+***
+
+### **`static event LibPdInstance.Symbol`**
+Event for listening to Pure Data symbol (string) signals. See the [LibPdSymbol](#void-libpdsymbolstring-receiver-string-value) delegate.
+
+***
+
+### **`static event LibPdInstance.List`**
+Event for listening to Pure Data list signals. See the [LibPdList](#void-libpdliststring-receiver-object-args) delegate.
+
+***
+
+### **`static event LibPdInstance.Message`**
+Event for listening to Pure Data messages. See the [LibPdMessage](#void-libpdmessagestring-receiver-string-symbol-object-args) delegate.
+
+***
+***
+
+### **`static event LibPdInstance.MidiNoteOn`**
+Event for listening to Pure Data MIDI Note On signals. Listens to the output of Pure Data's **`noteout`** object. See the [LibPdMidiNoteOn](#void-libpdmidinoteonint-channel-int-pitch-int-velocity) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiControlChange`**
+Event for listening to Pure Data MIDI CC signals. Listens to the output of Pure Data's **`ctlout`** object. See the [LibPdMidiControlChange](#void-libpdmidicontrolchangeint-channel-int-controller-int-value) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiProgramChange`**
+Event for listening to Pure Data MIDI Program Change signals. Listens to the output of Pure Data's **`pgmout`** object. See the [LibPdMidiProgramChange](#void-libpdmidiprogramchangeint-channel-int-program) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiPitchBend`**
+Event for listening to Pure Data MIDI Pitch Bend signals. Listens to the output of Pure Data's **`bendout`** object. See the [LibPdMidiPitchBend](#void-libpdmidipitchbendint-channel-int-value) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiAftertouch`**
+Event for listening to Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`touchout`** object. See the [LibPdMidiAftertouch](#void-libpdmidiaftertouchint-channel-int-value) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiPolyAftertouch`**
+Event for listening to polyphonic Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`polytouchout`** object. See the [LibPdMidiPolyAftertouch](#void-libpdmidipolyaftertouchint-channel-int-pitch-int-value) delegate.
+
+***
+
+### **`static event LibPdInstance.MidiByte`**
+Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pure Data's **`midiout`** object. See the [LibPdMidiByte](#void-libpdmidibyteint-channel-int-value) delegate.
