@@ -89,78 +89,137 @@ Un-bind from a previously bound named **`send`** object.
 ## Events
 
 **`send`** object Events:
-- [**`static event LibPdInstance.Bang`**](#static-event-libpdinstancebang)
-- [**`static event LibPdInstance.Float`**](#static-event-libpdinstancefloat)
-- [**`static event LibPdInstance.Symbol`**](#static-event-libpdinstancesymbol)
-- [**`static event LibPdInstance.List`**](#static-event-libpdinstancelist)
-- [**`static event LibPdInstance.Message`**](#static-event-libpdinstancemessage)
+- **`static event `[`LibPdInstance.Bang`](#static-event-libpdinstancebang)**
+- **`static event `[`LibPdInstance.Float`](#static-event-libpdinstancefloat)**
+- **`static event `[`LibPdInstance.Symbol`](#static-event-libpdinstancesymbol)**
+- **`static event `[`LibPdInstance.List`](#static-event-libpdinstancelist)**
+- **`static event `[`LibPdInstance.Message`](#static-event-libpdinstancemessage)**
 
 MIDI object Events:
-- [**`static event LibPdInstance.MidiNoteOn`**](#static-event-libpdinstancemidinoteon)
-- [**`static event LibPdInstance.MidiControlChange`**](#static-event-libpdinstancemidicontrolchange)
-- [**`static event LibPdInstance.MidiProgramChange`**](#static-event-libpdinstancemidiprogramchange)
-- [**`static event LibPdInstance.MidiPitchBend`**](#static-event-libpdinstancemidipitchbend)
-- [**`static event LibPdInstance.MidiAftertouch`**](#static-event-libpdinstancemidiaftertouch)
-- [**`static event LibPdInstance.MidiPolyAftertouch`**](#static-event-libpdinstancemidipolyaftertouch)
-- [**`static event LibPdInstance.MidiByte`**](#static-event-libpdinstancemidibyte)
+- **`static event `[`LibPdInstance.MidiNoteOn`](#static-event-libpdinstancemidinoteon)**
+- **`static event `[`LibPdInstance.MidiControlChange`](#static-event-libpdinstancemidicontrolchange)**
+- **`static event `[`LibPdInstance.MidiProgramChange`](#static-event-libpdinstancemidiprogramchange)**
+- **`static event `[`LibPdInstance.MidiPitchBend`](#static-event-libpdinstancemidipitchbend)**
+- **`static event `[`LibPdInstance.MidiAftertouch`](#static-event-libpdinstancemidiaftertouch)**
+- **`static event `[`LibPdInstance.MidiPolyAftertouch`](#static-event-libpdinstancemidipolyaftertouch)**
+- **`static event `[`LibPdInstance.MidiByte`](#static-event-libpdinstancemidibyte)**
 
 ***
 
 ### **`static event LibPdInstance.Bang`**
-Event for listening to Pure Data bang signals from **`send`** objects. See the [LibPdBang](#void-libpdbangstring-receiver) delegate.
+Event for listening to Pure Data bang signals from **`send`** objects. See the [LibPdBang](#delegate-void-libpdbangstring-sender) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Float`**
-Event for listening to Pure Data float signals **`send`** objects. See the [LibPdFloat](#void-libpdfloatstring-receiver-float-value) delegate.
+Event for listening to Pure Data float signals **`send`** objects. See the [LibPdFloat](#delegate-void-libpdfloatstring-sender-float-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Symbol`**
-Event for listening to Pure Data symbol (string) signals **`send`** objects. See the [LibPdSymbol](#void-libpdsymbolstring-receiver-string-value) delegate.
+Event for listening to Pure Data symbol (string) signals **`send`** objects. See the [LibPdSymbol](#delegate-void-libpdsymbolstring-sender-string-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.List`**
-Event for listening to Pure Data list signals **`send`** objects. See the [LibPdList](#void-libpdliststring-receiver-object-args) delegate.
+Event for listening to Pure Data list signals **`send`** objects. See the [LibPdList](#delegate-void-libpdliststring-sender-object-args) delegate.
 
 ***
 
 ### **`static event LibPdInstance.Message`**
-Event for listening to Pure Data messages **`send`** objects. See the [LibPdMessage](#void-libpdmessagestring-receiver-string-symbol-object-args) delegate.
+Event for listening to Pure Data messages **`send`** objects. See the [LibPdMessage](#delegate-void-libpdmessagestring-sender-string-symbol-object-args) delegate.
 
 ***
 ***
 
 ### **`static event LibPdInstance.MidiNoteOn`**
-Event for listening to Pure Data MIDI Note On signals. Listens to the output of Pure Data's **`noteout`** object. See the [LibPdMidiNoteOn](#void-libpdmidinoteonint-channel-int-pitch-int-velocity) delegate.
+Event for listening to Pure Data MIDI Note On signals. Listens to the output of Pure Data's **`noteout`** object. See the [LibPdMidiNoteOn](#delegate-void-libpdmidinoteonint-channel-int-pitch-int-velocity) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiControlChange`**
-Event for listening to Pure Data MIDI CC signals. Listens to the output of Pure Data's **`ctlout`** object. See the [LibPdMidiControlChange](#void-libpdmidicontrolchangeint-channel-int-controller-int-value) delegate.
+Event for listening to Pure Data MIDI CC signals. Listens to the output of Pure Data's **`ctlout`** object. See the [LibPdMidiControlChange](#delegate-void-libpdmidicontrolchangeint-channel-int-controller-int-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiProgramChange`**
-Event for listening to Pure Data MIDI Program Change signals. Listens to the output of Pure Data's **`pgmout`** object. See the [LibPdMidiProgramChange](#void-libpdmidiprogramchangeint-channel-int-program) delegate.
+Event for listening to Pure Data MIDI Program Change signals. Listens to the output of Pure Data's **`pgmout`** object. See the [LibPdMidiProgramChange](#delegate-void-libpdmidiprogramchangeint-channel-int-program) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiPitchBend`**
-Event for listening to Pure Data MIDI Pitch Bend signals. Listens to the output of Pure Data's **`bendout`** object. See the [LibPdMidiPitchBend](#void-libpdmidipitchbendint-channel-int-value) delegate.
+Event for listening to Pure Data MIDI Pitch Bend signals. Listens to the output of Pure Data's **`bendout`** object. See the [LibPdMidiPitchBend](#delegate-void-libpdmidipitchbendint-channel-int-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiAftertouch`**
-Event for listening to Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`touchout`** object. See the [LibPdMidiAftertouch](#void-libpdmidiaftertouchint-channel-int-value) delegate.
+Event for listening to Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`touchout`** object. See the [LibPdMidiAftertouch](#delegate-void-libpdmidiaftertouchint-channel-int-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiPolyAftertouch`**
-Event for listening to polyphonic Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`polytouchout`** object. See the [LibPdMidiPolyAftertouch](#void-libpdmidipolyaftertouchint-channel-int-pitch-int-value) delegate.
+Event for listening to polyphonic Pure Data MIDI Aftertouch signals. Listens to the output of Pure Data's **`polytouchout`** object. See the [LibPdMidiPolyAftertouch](#delegate-void-libpdmidipolyaftertouchint-channel-int-pitch-int-value) delegate.
 
 ***
 
 ### **`static event LibPdInstance.MidiByte`**
-Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pure Data's **`midiout`** object. See the [LibPdMidiByte](#void-libpdmidibyteint-channel-int-value) delegate.
+Event for listening to Pure Data MIDI Byte signals. Listens to the output of Pure Data's **`midiout`** object. See the [LibPdMidiByte](#delegate-void-libpdmidibyteint-channel-int-value) delegate.
+
+## Delegates
+
+**`send`** object Delegates:
+- **`delegate void `[`LibPdBang`](#delegate-void-libpdbangstring-sender)`(string sender)`**
+- **`delegate void `[`LibPdFloat`](#delegate-void-libpdfloatstring-sender-float-value)`(string sender, float value)`**
+- **`delegate void `[`LibPdSymbol`](#delegate-void-libpdsymbolstring-sender-string-value)`(string sender, string value)`**
+- **`delegate void `[`LibPdList`](#delegate-void-libpdliststring-sender-object-args)`(string sender, object[] args)`**
+- **`delegate void `[`LibPdMessage`](#delegate-void-libpdmessagestring-sender-string-symbol-object-args)`(string sender, string symbol, object[] args)`**
+
+***
+
+### **`delegate void LibPdBang(string sender)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|sender          |**`string`**    |Name of the **`send`** object which triggered this [Bang](#static-event-libpdinstancebang) Event.|
+
+Delegate function signature for functions that listen to Pure Data bang signals sent from **`send`** objects. See the [Bang](#static-event-libpdinstancebang) Event.
+
+***
+
+### **`delegate void LibPdFloat(string sender, float value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|sender          |**`string`**    |Name of the **`send`** object which triggered this [Float](#static-event-libpdinstancefloat) Event.|
+|value           |**`float`**     |Float value sent from the aforementioned **`send`** object.                     |
+
+Delegate function signature for functions that listen to Pure Data float signals sent from **`send`** objects. See the [Float](#static-event-libpdinstancefloat) Event.
+
+***
+
+### **`delegate void LibPdSymbol(string sender, string value)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|sender          |**`string`**    |Name of the **`send`** object which triggered this [Symbol](#static-event-libpdinstancesymbol) Event.|
+|value           |**`string`**    |Symbol(string) value sent from the aforementioned **`send`** object.            |
+
+Delegate function signature for functions that listen to Pure Data symbol(string) signals sent from **`send`** objects. See the [Symbol](#static-event-libpdinstancesymbol) Event.
+
+***
+
+### **`delegate void LibPdList(string sender, object[] args)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|sender          |**`string`**    |Name of the **`send`** object which triggered this [List](#static-event-libpdinstancelist) Event.|
+|args            |**`object[]`**  |Array of values sent from the aforementioned **`send`** object. May be any combination of floats and strings.|
+
+Delegate function signature for functions that listen to Pure Data list signals sent from **`send`** objects. See the [List](#static-event-libpdinstancelist) Event.
+
+***
+
+### **`delegate void LibPdMessage(string sender, string symbol, object[] args)`**
+|Parameter       |Type            |Description                                                                     |
+|----------------|----------------|--------------------------------------------------------------------------------|
+|sender          |**`string`**    |Name of the **`send`** object which triggered this [Message](#static-event-libpdinstancemessage) Event.|
+|symbol          |**`string`**    |The message keyword sent by the aforementioned **`send`** object.               |
+|args            |**`object[]`**  |Array of values sent from the aforementioned **`send`** object. May be any combination of floats and strings.|
+
+Delegate function signature for functions that listen to Pure Data message signals sent from **`send`** objects. See the [Message](#static-event-libpdinstancemessage) Event.
