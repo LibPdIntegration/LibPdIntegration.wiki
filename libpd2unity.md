@@ -28,7 +28,7 @@ class LibPd2UnityExample : public MonoBehaviour {
     //The Pure Data patch we will listen to.
     public LibPdInstance pdPatch;
 
-    //Setup the Component to listen for the specified send object when the
+    //Setup the Component to listen to the specified send object when the
     //Component is created.
     void Start() {
         //Bind to the named send object.
