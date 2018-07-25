@@ -2,8 +2,9 @@
 ## API Reference
 The following pages document the various functions and delegates etc. that LibPdIntegration provides via the [LibPdInstance.cs](https://github.com/LibPdIntegration/LibPdIntegration/blob/master/Assets/Scripts/LibPdInstance.cs) script.
 - [Communicating from Unity to libpd](unity2libpd)
-- [Communicating from libpd to Unity](libpd2unity)
+- [Communicating from libpd to Unity](libpd2unity) (under construction)
 - [Dealing with Pure Data Arrays](arrays)
+- [Spatialisation](spatialisation) (under construction)
 
 ## Examples
 A practical demonstration of some of LibPdIntegration's functionality can be found in the [LibPdIntegrationExamples](https://github.com/LibPdIntegration/LibPdIntegrationExamples) sister project.
