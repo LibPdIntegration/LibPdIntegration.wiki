@@ -1,5 +1,7 @@
 # Communicating from libpd to Unity
 
+### Note: at the time of writing, communication from libpd → Unity is broken when you have multiple LibPdInstances in your scene. I'm working on a fix.
+
 - [Summary](#summary)
 - [Example](#example)
 - [LibPdInstance Member Functions](#libpdinstance-member-functions)
