@@ -6,5 +6,5 @@
 - [Dealing with Pure Data Arrays](arrays)
 - [Spatialisation](spatialisation)
 
-##Platform-Specific Info
+## Platform-Specific Info
 - [iOS static library build instructions](iOS)
