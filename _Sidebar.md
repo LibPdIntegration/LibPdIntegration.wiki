@@ -5,3 +5,6 @@
 - [Communicating from libpd to Unity](libpd2unity)
 - [Dealing with Pure Data Arrays](arrays)
 - [Spatialisation](spatialisation)
+
+##Platform-Specific Info
+- [iOS static library build instructions](iOS)
