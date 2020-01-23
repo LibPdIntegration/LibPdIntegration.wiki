@@ -6,5 +6,8 @@ The following pages document the various functions and delegates etc. that LibPd
 - [Dealing with Pure Data Arrays](arrays)
 - [Spatialisation](spatialisation)
 
+## Platform-specific Info
+- [iOS static library build instructions](iOS)
+
 ## Examples
 A practical demonstration of some of LibPdIntegration's functionality can be found in the [LibPdIntegrationExamples](https://github.com/LibPdIntegration/LibPdIntegrationExamples) sister project.
