@@ -21,13 +21,17 @@ The following example demonstrates a Unity Component that listens for bangs from
 
 **LibPd2UnityExample.cs:**
 ```C#
-class LibPd2UnityExample : public MonoBehaviour {
+using UnityEngine;
+
+public class LibPd2UnityExample : MonoBehaviour
+{
     //The Pure Data patch we will listen to.
     public LibPdInstance pdPatch;
 
     //Setup the Component to listen to the specified send object when the
     //Component is created.
-    void Start() {
+    void Start()
+    {
         //Bind to the named send object.
         pdPatch.Bind("BangTest");
     }
@@ -35,7 +39,8 @@ class LibPd2UnityExample : public MonoBehaviour {
     //Our receive function. Will be called whenever we receive a bang from the
     //"BangTest" send object in the PD patch. Note that this function has to
     //match the function signature of LibPdInstance's Bang event.
-    void BangReceive(string name) {
+    public void BangReceive(string name)
+    {
         //Note that BangReceive will actually get called for every send object
         //that we have Bind()-ed to which sends a bang. With more complicated
         //patches you will need to use the passed-in name string to determine
