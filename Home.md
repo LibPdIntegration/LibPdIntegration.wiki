@@ -7,7 +7,7 @@ The following pages document the various functions and delegates etc. that LibPd
 - [Spatialisation](spatialisation)
 
 ## Building libpd
-- [Generic instructions](libpdBuildInstructions)
+- [Generic libpd Build instructions](libpdBuildInstructions)
 - [iOS static library build instructions](iOS)
 
 ## Examples
