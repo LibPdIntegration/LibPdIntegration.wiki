@@ -6,7 +6,8 @@ The following pages document the various functions and delegates etc. that LibPd
 - [Dealing with Pure Data Arrays](arrays)
 - [Spatialisation](spatialisation)
 
-## Platform-Specific Info
+## Building libpd
+- [Generic instructions](libpdBuildInstructions)
 - [iOS static library build instructions](iOS)
 
 ## Examples
