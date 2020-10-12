@@ -1,0 +1,1 @@
+**Note:** if you are building your own libpd binaries, make sure you pass in the **``MULTI=true``** flag to enable support for multiple instances. Without this you will only be able to run a single Pd patch in your project.
