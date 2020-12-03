@@ -6,5 +6,6 @@
 - [Dealing with Pure Data Arrays](arrays)
 - [Spatialisation](spatialisation)
 
-## Platform-Specific Info
+## Building libpd
+- [Generic libpd build instructions](building-your-own-libpd-binaries)
 - [iOS static library build instructions](iOS)
