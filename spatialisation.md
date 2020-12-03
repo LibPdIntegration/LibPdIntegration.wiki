@@ -3,7 +3,6 @@
 - [Summary](#summary)
 - [Working with Unity's default spatialisation](#working-with-unitys-default-spatialisation)
 - [Working with spatializer plugins](#working-with-spatializer-plugins)
-    - [Spatializer Plugin Comparison](#spatializer-plugin-comparison)
 
 ## Summary
 
@@ -39,12 +38,12 @@ This will effectively apply the spatialisation that Unity applies to Audio Sourc
 
 ## Working with spatializer plugins
 
-Unity currently provides 3 Spatializer Plugins. These are designed specifically for headphone use in VR, and apply a [Head Related Transfer Function](https://en.wikipedia.org/wiki/Head-related_transfer_function) to audio sources in Unity to try and simulate the way the human ear perceives sound spatialisation cues in the real world. As such, they're perhaps not best suited to applications intended to be listened to on speakers instead of headphones. That said, they do offer a simpler setup than the alternative method described further down the page.
+Alternatively you can work with a custom spatialisation framework, using a Spatializer Plugin. Spatializer Plugins make implementation a bit simpler, but they do require you to import a spatialisation framework into your project. The following example uses [Steam Audio](https://valvesoftware.github.io/steam-audio/), but the steps are identical regardless of which framework you use.
 
-The same setup process is used for all 3 plugins:
+It should be noted that Spatializer Plugins are almost always intended for VR (i.e. headphone) use. So this approach may not make sense if you're building a project intended for speaker output.
 
 1. _Edit -> Project Settings... -> Audio_.
-2. Set **Spatializer Plugin** to **OculusSpatializer**.
+2. Set **Spatializer Plugin** to **Steam Audio Spatializer** (or, whatever plugin you're using).
 
 ![Unity Audio Settings: Spatializer Plugin](https://github.com/LibPdIntegration/LibPdIntegration/blob/master/docs/images/spatializerplugin.png)
 
@@ -54,8 +53,7 @@ Then, for each **Audio Source** in your scene, set the **Spatial Blend** slider 
 
 ![Audio Source Spatialize toggles](https://github.com/LibPdIntegration/LibPdIntegration/blob/master/docs/images/spatializeposteffects.png)
 
-### Spatializer Plugin Comparison
+Other Spatializer Plugins:
 
-- **OculusSpatializer:** Seems to provide the cleanest output, but appears to attenuate the signal compared to the other options.
-- **MS HRTF Spatializer:** Louder than OculusSpatializer, but colours the signal noticeably. Only works with a samplerate of [48000Hz](https://docs.microsoft.com/en-us/windows/mixed-reality/spatial-sound-in-unity).
-- **ResonanceAudio:** Not working at time of writing?
+- [Resonance Audio](https://resonance-audio.github.io/resonance-audio/)
+- [Oculus Audio](https://developer.oculus.com/audio/)
