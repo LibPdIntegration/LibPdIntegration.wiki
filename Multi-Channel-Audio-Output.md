@@ -1,6 +1,6 @@
 # Multi-Channel Audio Output
 
-LibPdIntegration supports all of [Unity's supported speaker modes](https://docs.unity3d.com/ScriptReference/AudioSpeakerMode.html), with some caveats. This page explains how to output to 5.1 or 7.1 etc. and flags up a few potential issues.
+LibPdIntegration supports all of [Unity's supported speaker modes](https://docs.unity3d.com/ScriptReference/AudioSpeakerMode.html), with some caveats. This page explains how to output to 5.1 or 7.1 etc. and flags up a few issues you may run into.
 
 - [Working with different speaker modes](#working-with-different-speaker-modes)
 - [What happens if the soundcard doesn't support the selected speaker mode?](#what-happens-if-the-soundcard-doesnt-support-the-selected-speaker-mode)
